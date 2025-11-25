@@ -1,0 +1,46 @@
+{
+  "name": "luxe-legal-dashboard",
+  "version": "1.0.0",
+  "description": "LuxeFront Legal Edition Executive Command Center Dashboard",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-scripts": "5.0.1",
+    "react-router-dom": "^6.8.1",
+    "socket.io-client": "^4.7.2",
+    "recharts": "^2.7.2",
+    "antd": "^5.8.4",
+    "@ant-design/icons": "^5.2.5",
+    "axios": "^1.4.0",
+    "moment": "^2.29.4",
+    "lodash": "^4.17.21",
+    "classnames": "^2.3.2",
+    "react-query": "^3.39.3"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "proxy": "http://localhost:3000"
+}
